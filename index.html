@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ارزون هوش | چت ChatGPT کهکشانی</title>
+<link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="nebula"></div>
+<div id="onboarding" class="onboarding">
+<div class="ob-card">
+<div class="ob-logo">✨ ارزون هوش</div>
+<h2>به کهکشان خوش اومدی!</h2>
+<p>اسمت و ایمیلت رو بگو تا شروع کنیم</p>
+<label>نام نمایشی</label>
+<input type="text" id="userName" placeholder="مثلاً امیر" />
+<label>ایمیل</label>
+<input type="email" id="userEmail" dir="ltr" placeholder="you@mail.com" />
+<button id="startBtn">شروع گفتگو 🚀</button>
+<span id="obError" class="ob-error"></span>
+</div>
+</div>
+<header class="header">
+<div class="logo">✨ ارزون هوش</div>
+<div class="subtitle">چت اختصاصی ChatGPT ـ نسخه‌ی کهکشانی</div>
+</header>
+<main class="wrap">
+<div class="controls">
+<div class="model-badge">متصل به ChatGPT • GPT-4o Mini</div>
+<div class="ctrl">
+<label>خلاقیت: <span id="tempVal">0.7</span></label>
+<input type="range" id="temp" min="0" max="1.5" step="0.1" value="0.7" />
+</div>
+<button id="clear" class="ghost-btn">پاک کردن چت</button>
+<p id="status" class="status">آماده‌ی پرواز در کهکشان 🪐</p>
+</div>
+<section class="chat-card">
+<div id="messages" class="messages"></div>
+<div id="preview" class="preview"></div>
+<div class="input-row">
+<input type="text" id="input" placeholder="پیامت را به ChatGPT بنویس..." />
+<div class="btns">
+<button id="imgBtn" class="mini-btn">عکس</button>
+<button id="fileBtn" class="mini-btn">فایل</button>
+<button id="send" class="send-btn"><span class="send-text">ارسال</span></button>
+</div>
+<input type="file" id="imgInput" accept="image/*" hidden />
+<input type="file" id="fileInput" accept=".txt,.md,.csv,.json,.js,.py,.html,.css" hidden />
+</div>
+</section>
+</main>
+<script src="script.js?v=4"></script>
+</body>
+</html>
